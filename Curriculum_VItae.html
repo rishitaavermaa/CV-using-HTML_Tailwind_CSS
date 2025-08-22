@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rishita Verma - Professional CV</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8fafc;
+        }
+        .main-container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            border-radius: 1rem;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        @media (min-width: 768px) {
+            .main-container {
+                flex-direction: row;
+            }
+        }
+        .left-panel {
+            background-color: #1e3a8a; /* Deep blue background */
+            color: #dbeafe; /* Light blue-gray text */
+            padding: 2.5rem;
+        }
+        .right-panel {
+            background-color: #ffffff;
+            padding: 2.5rem;
+            flex-grow: 1;
+        }
+        .section-title {
+            position: relative;
+            font-weight: 600;
+            color: #1e3a8a;
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #e2e8f0;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -2px;
+            width: 40px;
+            height: 2px;
+            background-color: #3b82f6; /* A lighter blue accent */
+        }
+        .list-item {
+            display: flex;
+            align-items: flex-start;
+        }
+        .list-dot {
+            width: 8px;
+            height: 8px;
+            background-color: #3b82f6;
+            border-radius: 50%;
+            flex-shrink: 0;
+            margin-top: 6px;
+        }
+        .list-content {
+            margin-left: 0.75rem;
+        }
+        .text-light-blue {
+            color: #dbeafe;
+        }
+    </style>
+</head>
+<body class="p-8">
+
+    <div class="main-container md:flex">
+
+        <!-- Left Panel (Sidebar) -->
+        <div class="left-panel md:w-1/3 flex flex-col items-center text-center md:items-start md:text-left">
+            
+            <!-- Contact Info -->
+            <div class="mb-8 w-full">
+                <h1 class="text-4xl font-bold mb-1 text-white">Rishita Verma</h1>
+                <p class="text-lg font-light mb-4">Tech Professional</p>
+                <div class="space-y-3 font-light text-sm">
+                    <p class="flex items-center md:justify-start justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-3 text-light-blue" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd" d="M12.316 3.051a1 1 0 01.638.293l3 3a1 1 0 01.293.638V17a1 1 0 01-1 1h-7a1 1 0 01-1-1V4a1 1 0 011-1h7zm-3 2a1 1 0 00-1 1v11a1 1 0 001 1h7a1 1 0 001-1v-4a1 1 0 00-1-1h-2a1 1 0 01-1-1V8a1 1 0 011-1h2a1 1 0 001-1V5a1 1 0 00-1-1h-7z" clip-rule="evenodd" />
+                        </svg>
+                        +91 XXXXXXXXXX
+                    </p>
+                    <p class="flex items-center md:justify-start justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-3 text-light-blue" viewBox="0 0 20 20" fill="currentColor">
+                            <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z" />
+                            <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z" />
+                        </svg>
+                        rishitaavermaa@gmail.com
+                    </p>
+                    <p class="flex items-center md:justify-start justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-3 text-light-blue" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                            <rect width="4" height="12" x="2" y="9" />
+                            <circle cx="4" cy="4" r="2" />
+                        </svg>
+                        <a href="https://www.linkedin.com/in/rishitaavermaa" target="_blank" class="hover:underline">linkedin.com/rishitaavermaa</a>
+                    </p>
+                    <p class="flex items-center md:justify-start justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-3 text-light-blue" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 3S18.73.57 15.36 2.58a15.42 15.42 0 0 0-7.72 0C4.27.57 3.09 3 3.09 3A5.07 5.07 0 0 0 3 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7.06a3.37 3.37 0 0 0-.94 2.61V22" />
+                        </svg>
+                        <a href="https://github.com/rishitaavermaa" target="_blank" class="hover:underline">github.com/rishitaavermaa</a>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Skills Section -->
+            <div class="mb-8 w-full">
+                <h2 class="text-xl font-semibold mb-4 text-white">Skills</h2>
+                <div class="space-y-2 text-sm">
+                    <p><span class="font-medium text-white">Languages:</span> C++, C, Python, Java, HTML, CSS, JavaScript, PHP</p>
+                    <p><span class="font-medium text-white">Tools/Platforms:</span> MySQL, IntelliJ IDEA, GitHub, Visual Studio Code, PowerBI</p>
+                    <p><span class="font-medium text-white">Soft Skills:</span> Problem-Solving, Team Leadership, Adaptability, Project Management, Decision-making, Communication</p>
+                </div>
+            </div>
+
+            <!-- Education Section -->
+            <div class="mb-8 w-full">
+                <h2 class="text-xl font-semibold mb-4 text-white">Education</h2>
+                <div class="space-y-4 text-sm">
+                    <div>
+                        <div class="font-semibold text-white">Lovely Professional University</div>
+                        <p class="text-xs text-light-blue">Aug '24 – Present</p>
+                        <p>Masters of Computer Applications, CGPA: 8.64</p>
+                    </div>
+                    <div>
+                        <div class="font-semibold text-white">Indira Gandhi National Open University</div>
+                        <p class="text-xs text-light-blue">Jan '21 – Jul '24</p>
+                        <p>Bachelor of Computer Applications, CGPA: 7.5</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Certifications Section -->
+            <div class="w-full">
+                <h2 class="text-xl font-semibold mb-4 text-white">Certifications</h2>
+                <div class="space-y-2 text-sm">
+                    <p><span class="font-medium text-white">C++ Programming</span> from Saylor.org</p>
+                    <p><span class="font-medium text-white">Java Programming</span> from upGrad</p>
+                    <p><span class="font-medium text-white">Data Structures & Algorithms</span> from geeksforgeeks</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Panel (Main Content) -->
+        <div class="right-panel md:w-2/3">
+
+            <!-- Professional Summary -->
+            <section class="mb-8">
+                <h2 class="section-title">Professional Summary</h2>
+                <p class="text-gray-700 leading-relaxed">
+                    A highly motivated and adaptable Masters of Computer Applications student with a strong foundation in data analysis, software development, and project management. Eager to apply analytical and technical skills to a challenging research-oriented or business-focused role. Proven ability to handle complex data, streamline processes, and work effectively in a team environment.
+                </p>
+            </section>
+
+            <!-- Projects Section -->
+            <section class="mb-8">
+                <h2 class="section-title">Projects</h2>
+                
+                <!-- Vehicle Traffic System Project -->
+                <div class="mb-6">
+                    <div class="flex justify-between items-start">
+                        <h3 class="text-lg font-semibold text-gray-800">Vehicle Traffic System</h3>
+                        <span class="text-sm text-gray-500 font-medium">Jan 2024</span>
+                    </div>
+                    <p class="text-sm italic text-gray-600 mb-2">Python, OpenCV, TensorFlow, YOLO, Deep Learning, Computer Vision</p>
+                    <ul class="list-none space-y-2 text-gray-700">
+                        <li class="list-item">
+                            <div class="list-dot"></div>
+                            <p class="list-content">Designed an AI-powered traffic monitoring system to detect helmets, vehicle speed, lane violations, vehicle count, and classification in real-time.</p>
+                        </li>
+                        <li class="list-item">
+                            <div class="list-dot"></div>
+                            <p class="list-content">Implemented deep learning models using OpenCV, TensorFlow, and YOLO to analyze traffic footage and identify rule violations.</p>
+                        </li>
+                        <li class="list-item">
+                            <div class="list-dot"></div>
+                            <p class="list-content">Enhanced road safety and traffic regulation by providing automated insights for law enforcement and smart city applications.</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Event Management App Project -->
+                <div class="mb-6">
+                    <div class="flex justify-between items-start">
+                        <h3 class="text-lg font-semibold text-gray-800">Event Management App</h3>
+                        <span class="text-sm text-gray-500 font-medium">May 2024</span>
+                    </div>
+                    <p class="text-sm italic text-gray-600 mb-2">Java, JSON, Swing, MySQL, JDBC</p>
+                    <ul class="list-none space-y-2 text-gray-700">
+                        <li class="list-item">
+                            <div class="list-dot"></div>
+                            <p class="list-content">Built a Java-based application that allows users to create, update, search, and manage events and attendees.</p>
+                        </li>
+                        <li class="list-item">
+                            <div class="list-dot"></div>
+                            <p class="list-content">Handled file persistence by storing and retrieving event data in structured JSON format, ensuring easy portability and readability.</p>
+                        </li>
+                        <li class="list-item">
+                            <div class="list-dot"></div>
+                            <p class="list-content">Designed an intuitive graphical user interface (GUI) using JavaFX and Swing to enhance user experience.</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- StyleHub Project -->
+                <div class="mb-6">
+                    <div class="flex justify-between items-start">
+                        <h3 class="text-lg font-semibold text-gray-800">StyleHub E-commerce Platform</h3>
+                        <span class="text-sm text-gray-500 font-medium">May 2024</span>
+                    </div>
+                    <p class="text-sm italic text-gray-600 mb-2">HTML, CSS, JavaScript, PHP, MySQL, MongoDB</p>
+                    <ul class="list-none space-y-2 text-gray-700">
+                        <li class="list-item">
+                            <div class="list-dot"></div>
+                            <p class="list-content">Developed a full-stack e-commerce platform with secure user authentication, dynamic product listings, and a shopping cart.</p>
+                        </li>
+                        <li class="list-item">
+                            <div class="list-dot"></div>
+                            <p class="list-content">Built an admin dashboard to efficiently manage inventory, orders, and user data, streamlining backend operations.</p>
+                        </li>
+                        <li class="list-item">
+                            <div class="list-dot"></div>
+                            <p class="list-content">Utilized HTML, CSS, and JavaScript for a user-friendly front end and PHP and MySQL for robust backend functionality.</p>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Experience Section -->
+            <section>
+                <h2 class="section-title">Experience</h2>
+                
+                <!-- HR and PR Head Experience -->
+                <div class="mb-6">
+                    <div class="flex justify-between items-start">
+                        <h3 class="text-lg font-semibold text-gray-800">HR and PR Head</h3>
+                        <span class="text-sm text-gray-500 font-medium">Jan' 23 to Nov' 24</span>
+                    </div>
+                    <p class="text-sm italic text-gray-600 mb-2">DR DY Patil Pushapalata Patil International School</p>
+                    <ul class="list-none space-y-2 text-gray-700">
+                        <li class="list-item">
+                            <div class="list-dot"></div>
+                            <p class="list-content">Managed and structured employee data, enhancing data accuracy, compliance, and handling skills.</p>
+                        </li>
+                        <li class="list-item">
+                            <div class="list-dot"></div>
+                            <p class="list-content">Streamlined recruitment and onboarding processes, improving workflow efficiency and decision-making.</p>
+                        </li>
+                        <li class="list-item">
+                            <div class="list-dot"></div>
+                            <p class="list-content">Implemented HR policies and resolved workplace concerns, strengthening analytical and problem-solving skills.</p>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- PR Head Experience -->
+                <div class="mb-6">
+                    <div class="flex justify-between items-start">
+                        <h3 class="text-lg font-semibold text-gray-800">PR Head</h3>
+                        <span class="text-sm text-gray-500 font-medium">Apr' 2021 to Jan' 23</span>
+                    </div>
+                    <p class="text-sm italic text-gray-600 mb-2">Leeds Asian School</p>
+                    <ul class="list-none space-y-2 text-gray-700">
+                        <li class="list-item">
+                            <div class="list-dot"></div>
+                            <p class="list-content">Facilitated seamless internal and external communication, addressing queries efficiently.</p>
+                        </li>
+                        <li class="list-item">
+                            <div class="list-dot"></div>
+                            <p class="list-content">Drafted and distributed official documents, ensuring clear and professional messaging.</p>
+                        </li>
+                        <li class="list-item">
+                            <div class="list-dot"></div>
+                            <p class="list-content">Organized events, meetings, and public engagements for effective coordination.</p>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+</body>
+</html>
